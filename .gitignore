@@ -1,0 +1,6 @@
+*.raw
+*.log
+*.net
+*.pdsbak
+*.dmp
+Backup/
